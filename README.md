@@ -1,4 +1,4 @@
-![Cyber Security Specialist ](blob:https://gemini.google.com/7a0aaed2-c369-43da-a7da-696ace6167f6)
+blob:https://gemini.google.com/7a0aaed2-c369-43da-a7da-696ace6167f6
 ### Hi there 👋, my name is MizanCU
 #### Cyber Security Specialist 
 
