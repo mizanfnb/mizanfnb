@@ -42,5 +42,65 @@ Email Me 👉 ✉️ **mizanfnb@gmail.com** For Collaboration/Project or Anythin
   ## 💰 You can help me by Donating
   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/mizancu) 
 
+Linux Basic Command Syntax
+1.	$ uname (Operating System Name)
+2.	$ uname -a (Operating System Name with version)
+3.	$ cat /etc/os-release (Operating System name with version details)
+4.	$ hostname (Computer name)
+5.	$ whoami (Login user name)
+6.	$ users (Regular or normal user)
+7.	$ groups
+8.	$ sudo su (Switch user to administrative or super user root)
+9.	$ ifconfig (Show the IP address)
+10.	$ route –n (show the router IP)
+11.	$ pwd (Present/Print working Directory)
+12.	$ date (To see the current date & Time)
+13.	$ timedatectl status (date & time with time zone status)
+14.	$ whatis (Short description of command, whatis ls, cat)
+15.	$ help (To see the help for specific command)
+16.	$ man (To see the manual for specific command)
+17.	$ mkdir (Make Directory)
+18.	$ cd (Change Directory)
+19.	$ touch (Create File)
+20.	$ echo (Write down text, creating new file with text & Add test in existing file)
+21.	$ cat (Read, write & create file)
+22.	$ cp (Copy Directory or File)
+23.	$ mv <move from> <move to> (Move or Rename Directory or File)
+24.	$ rmdir (Remove Empty Directory)
+25.	$ rm -r (Remove not Empty Directory)
+26.	$ rm (Remove file)
+27.	$ less (print the file but not to keep in terminal)
+28.	$ ls (Listing the content of the directory)
+29.	$ head (To see from top required numbers of line)
+30.	$ tail (To see from bottom required numbers of line)
+31.	$ Filter, Pipe & Grep (Filtering & Grepping)
+32.	$ Locate (Search for specific file extension)
+33.	$ Which (Search for Specific Directory)
+34.	$ Find (Search for specific dir or file)
+35.	$ Find (Search for specific file size wise)
+36.	$ zip (file compression)
+37.	$ gzip (file compression)
+38.	$ bzip2 (file compression)
+39.	$ tar (file compression)
+40.	$ tar (Directory compression)
+41.	$ du –sh (see file size)
+42.	$ sort –R (Random Sort)
+43.	$ sort –R (Reverse Sort)
+44.	$ sort –u (uniq Sort)
+45.	$ sort & uniq (Sorting & uniqueness count)
+46.	$ history (To see the previous executed command)
+47.	$ history –c (Clear permanent history)
+48.	Update the package lists- $sudo apt-get update
+49.	Upgrade installed packages: $sudo apt upgrade
+50.	Update the package lists & Upgrade installed packages:$ apt update && apt upgrade
+51.	Local Database Update: $sudo updated
+52.	Software installation from Local Repository: $sudo apt -get install terminator
+53.	Software installation from Downloaded file: $sudo dpkg -i sublime.deb
+54.	To see the package information before install: $sudo dpkg -info sublime.deb
+55.	To See the Installed Package: $sudo dpkg -l & $sudo dpkg -l| grep apache
+56.	To verify the package has installed or not: $sudo dpkg -V sublime.deb
+57.	To remove package: $sudo dpkg -r sublime.deb
+58.	$History( show Previously used command list)
+
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
